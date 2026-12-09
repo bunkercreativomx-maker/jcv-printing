@@ -1,2 +1,5 @@
 raw/
 qa/
+router/node_modules
+.wrangler/
+dist/
